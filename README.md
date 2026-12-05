@@ -2,9 +2,7 @@
 
 Ask a question in Arabic or English. A router sends it to the specialist that owns the right source, each specialist fetches a real answer, and an aggregator merges what came back into one reply with the sources listed. No API key, no paid service, no model calls: Python standard library only.
 
-![Web interface answering an Arabic question with PubMed sources](screenshot_ui.png)
-
-The question in the screenshot is "دراسات عن علاج الربو عند الاطفال" (studies on treating asthma in children). The science specialist translated the terms, searched PubMed, and returned three papers with their links.
+The web page (`python app.py --web`) is a small right-to-left page: a question box, the final answer with its sources, and the router's decision underneath. Ask it "دراسات عن علاج الربو عند الاطفال" (studies on treating asthma in children) and the science specialist translates the terms, searches PubMed, and returns three papers with their links.
 
 ## What it does
 
@@ -154,7 +152,6 @@ add_question.py        append a question to a set
 eval_*.json            question sets
 evaluation_output*.txt stored results
 frozen_hashes.txt      SHA-256 of each set, taken before code changes
-screenshot_ui.png      the web interface
 README.ar.md           the Arabic README, kept as it was written
 ```
 
