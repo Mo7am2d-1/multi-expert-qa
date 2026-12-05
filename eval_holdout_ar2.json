@@ -1,0 +1,233 @@
+[
+ {
+  "q": "كم عدد سكان الهند سنة ٢٠١٩",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     1350000000.0,
+     1420000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "الناتج المحلي الاجمالي للصين في ٢٠٢٠",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     14000000000000.0,
+     15500000000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "عدد سكان المانيا ٢٠٢١",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     82000000.0,
+     84500000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "عدد سكان اليبان 2020",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     123000000.0,
+     128000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "سعر الدولار بالين الياباني 2021-06-01",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     107,
+     111
+    ]
+   }
+  ]
+ },
+ {
+  "q": "كام سعر اليورو بالجنيه الاسترليني 2022-05-02",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.83,
+     0.87
+    ]
+   }
+  ]
+ },
+ {
+  "q": "سعر الروبيه الهندية مقابل الدولار 2020-01-02",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.0135,
+     0.0145
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين هو البرت اينشتاين",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "نسبية",
+     "فيزياء",
+     "فيزيائي"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "فين تقع مدينة مراكش",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "المغرب"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ايه هي عاصمه اليابان",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "طوكيو"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "اشرح لي ايه هو الانترنت",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "شبكة"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "امتي بدات الثوره الفرنسيه",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "1789",
+     "١٧٨٩"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ابحاث عن مرض السكر والقهوه",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "coffee"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "دراسات عن علاج الربو عند الاطفال",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "asthma"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "هل يوجد ابحاث عن الاكتئاب والتمارين الرياضيه",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "depress"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "دراسه عن تاثير التدخين على الرئه",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "smok"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "اعمللي ملخص للكتاب ده",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "ينفع اسافر اسوان في الصيف",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "ايه هو الانترنت وسعر الدولار بالين 2021-06-01",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "شبكة"
+    ]
+   },
+   {
+    "d": "currency",
+    "range": [
+     107,
+     111
+    ]
+   }
+  ]
+ }
+]
