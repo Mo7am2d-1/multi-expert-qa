@@ -1,0 +1,14 @@
+وضع: offline   مجموعة: eval_holdout_ar2.json
+
+domain         n    router    answer
+currency       3      100%      100%   (3/3, 3/3)
+multi          1      100%      100%   (1/1, 1/1)
+none           2      100%      100%   (2/2, 2/2)
+science        4      100%      100%   (4/4, 4/4)
+wikipedia      5      100%      100%   (5/5, 5/5)
+worldbank      4      100%      100%   (4/4, 4/4)
+ALL           19      100%      100%   (19/19, 19/19)
+
+أخطاء الموجّه (0):
+
+إجابات خاطئة (0):
