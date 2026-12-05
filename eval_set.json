@@ -1,0 +1,605 @@
+[
+ {
+  "q": "What is the capital of Australia?",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Canberra"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "who discovered penicillin",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Fleming"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Explain what an algorithm is",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "instructions"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "who built the Great Pyramid of Giza?",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Khufu"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "when was the Suez Canal opened",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "1869"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "tell me about Naguib Mahfouz",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Nobel"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What is the tallest mountain in the world?",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Everest"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Who wrote Hamlet?",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Shakespeare"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What is machine learning?",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "learn"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Where is the city of Alexandria?",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Egypt"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ما هي عاصمة أستراليا؟",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Canberra"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "How many people live in Egypt?",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     105000000.0,
+     115000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "what's the GDP of Germany in 2021?",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     4100000000000.0,
+     4400000000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Life expectancy in Egypt 2019",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     70,
+     73.5
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Population of Saudi Arabia in 2019",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     33000000.0,
+     36000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "How big is Canada in square kilometres?",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     9800000.0,
+     10100000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "GDP of Nigeria in 2015",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     450000000000.0,
+     520000000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "كم عدد سكان مصر في 2020؟",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     104000000.0,
+     115000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "how much is 1 dollar in euros on 2023-03-01",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.93,
+     0.96
+    ]
+   }
+  ]
+ },
+ {
+  "q": "EUR to USD rate on 2022-09-30",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.97,
+     0.99
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What was the pound to dollar rate on 2020-03-18?",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     1.14,
+     1.19
+    ]
+   }
+  ]
+ },
+ {
+  "q": "USD to GBP on 2021-01-04",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.72,
+     0.75
+    ]
+   }
+  ]
+ },
+ {
+  "q": "USD to CHF rate on 2019-12-31",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.955,
+     0.98
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What is the Egyptian pound to dollar rate today?",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "no_answer": true
+   }
+  ]
+ },
+ {
+  "q": "Who won the 2018 World Cup?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "France"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "who won the world cup in 2010",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Spain"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What was the score of the 2022 World Cup final?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Argentina"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Who was the top scorer of the 2014 World Cup?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Rodr"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "How many goals did Mbappe score in the 2022 World Cup?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "8"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Who won the Premier League in 2015-16?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Leicester"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Who won the Champions League in 2019?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Liverpool"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Which journal published the Pfizer BNT162b2 COVID-19 vaccine trial results?",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "N Engl J Med"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "what does recent research say about metformin and cancer",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "cancer"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Is there research on CRISPR for sickle cell disease?",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "sickle"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "papers about intermittent fasting and weight loss",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "fasting"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What causes type 1 diabetes according to studies?",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "diabetes"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "any studies on vitamin D and COVID-19",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "vitamin D"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What's Brazil's GDP in 2019 and who discovered penicillin?",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     1800000000000.0,
+     1950000000000.0
+    ]
+   },
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Fleming"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Who won the 2018 World Cup, and what's the population of France in 2018?",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "France"
+    ]
+   },
+   {
+    "d": "worldbank",
+    "range": [
+     66000000.0,
+     68000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "GBP to USD on 2020-03-18 and also who invented the telephone",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     1.14,
+     1.19
+    ]
+   },
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Bell"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "life expectancy in Japan 2019 and any studies on vitamin D",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     83.5,
+     85.5
+    ]
+   },
+   {
+    "d": "science",
+    "contains": [
+     "vitamin D"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Who won the 2010 world cup and what was the EUR to USD rate on 2010-07-12",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Spain"
+    ]
+   },
+   {
+    "d": "currency",
+    "range": [
+     1.23,
+     1.29
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What is CRISPR and is there research on it for sickle cell?",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "gene",
+     "DNA"
+    ]
+   },
+   {
+    "d": "science",
+    "contains": [
+     "sickle"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What's the best pizza in Cairo?",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "Write me a poem about the Nile",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "how do I fix a flat tire",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "Will it rain in Cairo tomorrow?",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "Who will win the next World Cup?",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "Should I study medicine or engineering?",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "ما هو أفضل لابتوب للطلاب؟",
+  "domain": "none",
+  "checks": []
+ }
+]
