@@ -1,0 +1,19 @@
+وضع: offline   مجموعة: eval_holdout.json
+
+domain         n    router    answer
+currency       2      100%      100%   (2/2, 2/2)
+multi          1      100%        0%   (1/1, 0/1)
+none           1      100%      100%   (1/1, 1/1)
+science        2      100%      100%   (2/2, 2/2)
+sports         2      100%      100%   (2/2, 2/2)
+wikipedia      2      100%       50%   (2/2, 1/2)
+worldbank      2      100%      100%   (2/2, 2/2)
+ALL           12      100%       83%   (12/12, 10/12)
+
+أخطاء الموجّه (0):
+
+إجابات خاطئة (2):
+  - what is the largest planet in our solar system
+      [wikipedia] Solar System: The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one. The Solar System is an isolated single-st
+  - population of Turkey in 2019 and who discovered insulin
+      [worldbank] Population of Turkiye in 2019: 82,579,440 people | [wikipedia] NPH insulin: Neutral Protamine Hagedorn (NPH) insulin, also known as isophane insulin, is an intermediate-acting insulin given to help control bloo
