@@ -1,0 +1,22 @@
+[
+ {"q":"What is photosynthesis?","domain":"wikipedia","checks":[{"d":"wikipedia","contains":["light"]}]},
+ {"q":"Who invented the telephone?","domain":"wikipedia","checks":[{"d":"wikipedia","contains":["Bell"]}]},
+ {"q":"Who was Ibn al-Haytham?","domain":"wikipedia","checks":[{"d":"wikipedia","contains":["optics"]}]},
+ {"q":"What is the capital of France?","domain":"wikipedia","checks":[{"d":"wikipedia","contains":["Paris"]}]},
+ {"q":"When did World War II end?","domain":"wikipedia","checks":[{"d":"wikipedia","contains":["1945"]}]},
+ {"q":"Who discovered penicillin?","domain":"wikipedia","checks":[{"d":"wikipedia","contains":["Fleming"]}]},
+ {"q":"What is the Rosetta Stone?","domain":"wikipedia","checks":[{"d":"wikipedia","contains":["196 BC","decree"]}]},
+ {"q":"What is the population of Egypt in 2020?","domain":"worldbank","checks":[{"d":"worldbank","range":[104e6,115e6]}]},
+ {"q":"What was the GDP of Japan in 2020?","domain":"worldbank","checks":[{"d":"worldbank","range":[4.8e12,5.3e12]}]},
+ {"q":"What was the life expectancy in Japan in 2019?","domain":"worldbank","checks":[{"d":"worldbank","range":[83.5,85.5]}]},
+ {"q":"What is the area of Brazil?","domain":"worldbank","checks":[{"d":"worldbank","range":[8.4e6,8.6e6]}]},
+ {"q":"What was the USD to EUR exchange rate on 2024-01-02?","domain":"currency","checks":[{"d":"currency","range":[0.90,0.925]}]},
+ {"q":"Convert GBP to JPY on 2023-06-01","domain":"currency","checks":[{"d":"currency","range":[168,180]}]},
+ {"q":"Exchange rate EUR to CHF on 2022-01-03","domain":"currency","checks":[{"d":"currency","range":[1.02,1.05]}]},
+ {"q":"What was the USD to JPY exchange rate on 2022-03-15?","domain":"currency","checks":[{"d":"currency","range":[115,121]}]},
+ {"q":"What was the population of Japan in 2020 and who invented the telephone?","domain":"multi","checks":[{"d":"worldbank","range":[123e6,128e6]},{"d":"wikipedia","contains":["Bell"]}]},
+ {"q":"What was the USD to EUR exchange rate on 2024-01-02 and what was the population of Egypt in 2020?","domain":"multi","checks":[{"d":"currency","range":[0.90,0.925]},{"d":"worldbank","range":[104e6,115e6]}]},
+ {"q":"What is the best pizza place near me?","domain":"none","checks":[]},
+ {"q":"Write a poem about the sea","domain":"none","checks":[]},
+ {"q":"How do I fix a flat bike tire?","domain":"none","checks":[]}
+]
