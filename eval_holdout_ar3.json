@@ -1,0 +1,158 @@
+[
+ {
+  "q": "عدد سكان نيجيريا في ٢٠٢٠",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     200000000.0,
+     212000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "الناتج المحلي لمصر 2019",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     290000000000.0,
+     320000000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "متوسط عمر الانسان في اليابان 2019",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     83.5,
+     85.5
+    ]
+   }
+  ]
+ },
+ {
+  "q": "سعر الفرنك السويسري مقابل اليورو 2021-03-01",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.89,
+     0.915
+    ]
+   }
+  ]
+ },
+ {
+  "q": "كم يساوي اليورو بالليره التركيه 2022-08-01",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     16.5,
+     18.3
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين هو توماس اديسون",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "المصباح"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ما هي اكبر دوله في العالم",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "روسيا"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "فين يقع جبل ايفرست",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "نيبال",
+     "التبت"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "امتي تاسست جامعة القاهره",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "1908",
+     "١٩٠٨"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ابحاث عن الصيام المتقطع وانقاص الوزن",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "fasting"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "دراسات عن الاسبرين وامراض القلب",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "aspirin"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "تجارب سريريه عن لقاح الانفلونزا",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "influenza"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "رشحلي فيلم اشوفه الليله",
+  "domain": "none",
+  "checks": []
+ }
+]
