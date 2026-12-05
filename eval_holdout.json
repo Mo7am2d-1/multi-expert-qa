@@ -1,0 +1,150 @@
+[
+ {
+  "q": "Who painted the Mona Lisa?",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Leonardo"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "what is the largest planet in our solar system",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Jupiter"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "GDP of India in 2018",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     2600000000000.0,
+     2800000000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "population of Indonesia in 2021",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     270000000.0,
+     280000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "CAD to USD on 2022-06-15",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.76,
+     0.79
+    ]
+   }
+  ]
+ },
+ {
+  "q": "What was the euro to yen rate on 2021-05-10?",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     130,
+     135
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Who won the 2022 World Cup?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Argentina"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Which country won the 2014 World Cup?",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Germany"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "studies on aspirin and heart attack prevention",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "aspirin"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Is there evidence on melatonin for sleep?",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "melatonin"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "population of Turkey in 2019 and who discovered insulin",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     83000000.0,
+     85000000.0
+    ]
+   },
+   {
+    "d": "wikipedia",
+    "contains": [
+     "Banting"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "Recommend a good movie for tonight",
+  "domain": "none",
+  "checks": []
+ }
+]
