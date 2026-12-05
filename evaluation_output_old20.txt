@@ -1,0 +1,15 @@
+وضع: offline   مجموعة: eval_set_v1_20.json
+
+domain         n    router    answer
+currency       4      100%      100%   (4/4, 4/4)
+multi          2      100%      100%   (2/2, 2/2)
+none           3      100%      100%   (3/3, 3/3)
+wikipedia      7      100%       86%   (7/7, 6/7)
+worldbank      4      100%      100%   (4/4, 4/4)
+ALL           20      100%       95%   (20/20, 19/20)
+
+أخطاء الموجّه (0):
+
+إجابات خاطئة (1):
+  - Who was Ibn al-Haytham?
+      [wikipedia] Ibn al-Haytham: Ibn al-Haytham, Latinized as Alhazen (c. 965 – c. 1040), was a mathematician, astronomer, and physicist of the Islamic Golden Age from Iraq. The works of Alhazen were frequently cited during t
