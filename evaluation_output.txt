@@ -1,0 +1,31 @@
+وضع: offline   مجموعة: eval_set.json
+
+domain         n    router    answer
+currency       6      100%      100%   (6/6, 6/6)
+multi          6      100%      100%   (6/6, 6/6)
+none           7      100%      100%   (7/7, 7/7)
+science        6      100%       83%   (6/6, 5/6)
+sports         7      100%       71%   (7/7, 5/7)
+wikipedia     11      100%       73%   (11/11, 8/11)
+worldbank      7      100%       71%   (7/7, 5/7)
+ALL           50      100%       84%   (50/50, 42/50)
+
+أخطاء الموجّه (0):
+
+إجابات خاطئة (8):
+  - who built the Great Pyramid of Giza?
+      [wikipedia] Great Pyramid of Giza: The Great Pyramid of Giza is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. It was built c. 2600 BC over a period of about
+  - What is the tallest mountain in the world?
+      [wikipedia] Tallest mountain: The superlative, tallest mountain is often used when what is meant is highest mountain. The height of a mountain is normally expressed as its altitude above mean sea level.
+  - ما هي عاصمة أستراليا؟
+      [wikipedia] أستراليا: أُسْتُرَالِيَا أو أُسْتُرَالِيَة أو نِيُوهُولَنْدَة أو نُوحُولَنْدَة (الإنجليزية: Australia)، أو رسميًّا كُومِنْوِلْث أُسْتُرَالِيَا (الإنجليزية: Commonwealth of Australia)، هي دولة ذات سيادة تضم ال
+  - Population of Saudi Arabia in 2019
+      [worldbank] Population of Saudi Arabia in 2019: 30,063,799 people
+  - How big is Canada in square kilometres?
+      [worldbank] Surface area of Canada in 2022: 15,634,410 sq. km
+  - Who won the Premier League in 2015-16?
+      No grounded answer. sports: أدعم كأس العالم فقط (لا يوجد مصدر مجاني بدون مفتاح للدوريات).
+  - Who won the Champions League in 2019?
+      No grounded answer. sports: أدعم كأس العالم فقط (لا يوجد مصدر مجاني بدون مفتاح للدوريات).
+  - Which journal published the Pfizer BNT162b2 COVID-19 vaccine trial results?
+      [science] Top PubMed papers: COVID-19 vaccines and adverse events of special interest: A multinational Global Vaccine Data Network (GVDN) cohort study of 99 million vaccinated individuals. (Vaccine, 2024, PMID 38350768) 
