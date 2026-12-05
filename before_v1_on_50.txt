@@ -1,0 +1,127 @@
+وضع: live   مجموعة: eval_set.json
+
+domain         n    router    answer
+currency       6       83%       67%   (5/6, 4/6)
+multi          6       33%       17%   (2/6, 1/6)
+none           7       86%       86%   (6/7, 6/7)
+science        6        0%        0%   (0/6, 0/6)
+sports         7        0%        0%   (0/7, 0/7)
+wikipedia     11       91%       18%   (10/11, 2/11)
+worldbank      7       71%       43%   (5/7, 3/7)
+ALL           50       56%       32%   (28/50, 16/50)
+
+أخطاء الموجّه (22):
+  - tell me about Naguib Mahfouz
+      expected: ['wikipedia']  got: []
+  - How many people live in Egypt?
+      expected: ['worldbank']  got: []
+  - How big is Canada in square kilometres?
+      expected: ['worldbank']  got: []
+  - how much is 1 dollar in euros on 2023-03-01
+      expected: ['currency']  got: []
+  - Who won the 2018 World Cup?
+      expected: ['sports']  got: ['wikipedia']
+  - who won the world cup in 2010
+      expected: ['sports']  got: ['wikipedia']
+  - What was the score of the 2022 World Cup final?
+      expected: ['sports']  got: []
+  - Who was the top scorer of the 2014 World Cup?
+      expected: ['sports']  got: ['wikipedia']
+  - How many goals did Mbappe score in the 2022 World Cup?
+      expected: ['sports']  got: []
+  - Who won the Premier League in 2015-16?
+      expected: ['sports']  got: ['wikipedia']
+  - Who won the Champions League in 2019?
+      expected: ['sports']  got: ['wikipedia']
+  - Which journal published the Pfizer BNT162b2 COVID-19 vaccine trial results?
+      expected: ['science']  got: []
+  - what does recent research say about metformin and cancer
+      expected: ['science']  got: []
+  - Is there research on CRISPR for sickle cell disease?
+      expected: ['science']  got: []
+  - papers about intermittent fasting and weight loss
+      expected: ['science']  got: []
+  - What causes type 1 diabetes according to studies?
+      expected: ['science']  got: []
+  - any studies on vitamin D and COVID-19
+      expected: ['science']  got: []
+  - Who won the 2018 World Cup, and what's the population of France in 2018?
+      expected: ['sports', 'worldbank']  got: ['wikipedia', 'worldbank']
+  - life expectancy in Japan 2019 and any studies on vitamin D
+      expected: ['science', 'worldbank']  got: ['worldbank']
+  - Who won the 2010 world cup and what was the EUR to USD rate on 2010-07-12
+      expected: ['currency', 'sports']  got: ['wikipedia', 'currency']
+  - What is CRISPR and is there research on it for sickle cell?
+      expected: ['science', 'wikipedia']  got: ['wikipedia']
+  - Who will win the next World Cup?
+      expected: []  got: ['wikipedia']
+
+إجابات خاطئة (34):
+  - What is the capital of Australia?
+      لا توجد إجابة موثقة. wikipedia: لا توجد إجابة موثقة (فشل الجلب: HTTP Error 429: Too Many Requests). (No grounded answer.)
+  - who discovered penicillin
+      [wikipedia] Discovery of penicillin: The discovery of penicillin was one of the most important scientific discoveries in the history of medicine. Ancient societies used moulds to treat infections and in the following cen
+  - Explain what an algorithm is
+      [wikipedia] Galactic algorithm: A galactic algorithm is an algorithm with state-of-the-art theoretical (asymptotic) performance, but which is not used due to practical constraints. Typical reasons are that the performanc
+  - who built the Great Pyramid of Giza?
+      [wikipedia] Great Pyramid of Giza: The Great Pyramid of Giza is the largest of the Egyptian pyramids and the most famous landmark of the Giza pyramid complex in Giza, Egypt. It is the oldest of the Seven Wonders of the A
+  - when was the Suez Canal opened
+      [wikipedia] Suez: Suez is a seaport city in north-eastern Egypt, located on the north coast of the Gulf of Suez on the Red Sea, near the southern terminus of the Suez Canal. The city is the capital and largest city of th
+  - tell me about Naguib Mahfouz
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - What is the tallest mountain in the world?
+      [wikipedia] Tallest mountain:  | The superlative, tallest mountain is often used when what is meant is highest mountain.
+  - Where is the city of Alexandria?
+      [wikipedia] Alexandria, Virginia: Alexandria is an independent city in the U.S. state of Virginia.
+  - ما هي عاصمة أستراليا؟
+      لا توجد إجابة موثقة. wikipedia: لم أفهم موضوع السؤال. (No grounded answer.)
+  - How many people live in Egypt?
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - Population of Saudi Arabia in 2019
+      [worldbank] Population of Saudi Arabia in 2019: 30,063,799 people
+  - How big is Canada in square kilometres?
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - كم عدد سكان مصر في 2020؟
+      لا توجد إجابة موثقة. worldbank: المؤشر المطلوب غير مدعوم (المدعوم: population, GDP, life expectancy, area). (No grounded answer.)
+  - how much is 1 dollar in euros on 2023-03-01
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - What is the Egyptian pound to dollar rate today?
+      [currency] 1 GBP = 1.2949 USD on 2026-12-04
+  - Who won the 2018 World Cup?
+      [wikipedia] 2018 FIFA World Cup: The 2018 FIFA World Cup was the 21st FIFA World Cup, the quadrennial world championship for national football teams organised by FIFA. It took place in Russia from 14 June to 15 July 2018
+  - who won the world cup in 2010
+      [wikipedia] 2010 FIFA World Cup: The 2010 FIFA World Cup was the 19th FIFA World Cup, the world championship for men's national football teams. It took place in South Africa from 11 June to 11 July 2010.
+  - What was the score of the 2022 World Cup final?
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - Who was the top scorer of the 2014 World Cup?
+      [wikipedia] List of FIFA World Cup top goalscorers: Players have scored more than 3,000 goals in the 23 men's FIFA World Cup tournaments, the goal record includes own goals scored, but not counting penalty shoot-outs. Si
+  - How many goals did Mbappe score in the 2022 World Cup?
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - Who won the Premier League in 2015-16?
+      [wikipedia] 2015–16 Premier League: The 2015–16 Premier League was the 24th season of the Premier League, the top English professional league for association football clubs, since its establishment in 1992, and the 117th
+  - Who won the Champions League in 2019?
+      [wikipedia] 2019 UEFA Champions League final: The 2019 UEFA Champions League final was the final match of the 2018–19 UEFA Champions League, the 64th season of Europe's premier club football tournament organised by UEFA 
+  - Which journal published the Pfizer BNT162b2 COVID-19 vaccine trial results?
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - what does recent research say about metformin and cancer
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - Is there research on CRISPR for sickle cell disease?
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - papers about intermittent fasting and weight loss
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - What causes type 1 diabetes according to studies?
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - any studies on vitamin D and COVID-19
+      لا يوجد متخصص مناسب لهذا السؤال، ولا أريد أن أخمّن. (No grounded answer.)
+  - What's Brazil's GDP in 2019 and who discovered penicillin?
+      [worldbank] GDP of Brazil in 2019: 1,873,288,205,059.7 US$ | [wikipedia] Discovery of penicillin: The discovery of penicillin was one of the most important scientific discoveries in the history of medicine. Ancient societi
+  - Who won the 2018 World Cup, and what's the population of France in 2018?
+      [wikipedia] 2018 FIFA World Cup: The 2018 FIFA World Cup was the 21st FIFA World Cup, the quadrennial world championship for national football teams organised by FIFA. It took place in Russia from 14 June to 15 July 2018
+  - life expectancy in Japan 2019 and any studies on vitamin D
+      [worldbank] Life expectancy at birth of Japan in 2019: 84.4 years
+  - Who won the 2010 world cup and what was the EUR to USD rate on 2010-07-12
+      [wikipedia] 2010 FIFA World Cup: The 2010 FIFA World Cup was the 19th FIFA World Cup, the world championship for men's national football teams. It took place in South Africa from 11 June to 11 July 2010. | [currency] 1 EUR
+  - What is CRISPR and is there research on it for sickle cell?
+      [wikipedia] Sickle cell disease: Sickle cell disease (SCD), also simply called sickle cell, is a group of inherited hemoglobin-related blood disorders. Sickle cell disease is caused by an abnormality in the oxygen-carryi
+  - Who will win the next World Cup?
+      [wikipedia] 2027 FIFA Women's World Cup: The 2027 FIFA Women's World Cup is scheduled to be the 10th edition of the FIFA Women's World Cup, the quadrennial international women's football championship contested by the nat
