@@ -1,0 +1,170 @@
+[
+ {
+  "q": "ما هى عاصمه مصر",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "القاهرة"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ايه هي عاصمة فرنسا",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "باريس"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ايه هو الذكاء الاصطناعي",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "ذكاء"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين هو محمد صلاح",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "ليفربول"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين اكتشف البنسلين",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "فليمنج",
+     "فلمنج",
+     "فلمينغ",
+     "فلمنغ"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ايه هي اهرامات الجيزة",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "خوفو"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "كام عدد سكان الهند سنة 2019",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     1350000000.0,
+     1420000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مساحة البرازيل",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     8400000.0,
+     8600000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "سعر اليورو بالين 2022-01-03",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     128,
+     134
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين كسب كاس العالم 2022",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "الأرجنتين"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ابحاث عن الصيام والسمنه",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "fasting",
+     "obesity"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "هل اشتري ايفون ولا سامسونج",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "ايه رايك في الاهلي والزمالك",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "ايه هو الذكاء الاصطناعي وسعر اليورو بالدولار 2022-01-03",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "ذكاء"
+    ]
+   },
+   {
+    "d": "currency",
+    "range": [
+     1.12,
+     1.14
+    ]
+   }
+  ]
+ }
+]
