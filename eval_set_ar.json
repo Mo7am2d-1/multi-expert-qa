@@ -1,0 +1,234 @@
+[
+ {
+  "q": "ما هي عاصمة أستراليا",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "كانبرا",
+     "كانبيرا"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين اخترع التليفون",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "بيل"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين هو نجيب محفوظ؟",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "نوبل"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ايه هي عملية البناء الضوئي",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "ضوئ",
+     "ضوء"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "امتي انتهت الحرب العالميه التانيه",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "1945",
+     "١٩٤٥"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين كتب مسرحية هاملت",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "شكسبير"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "فين مدينة الاسكندرية",
+  "domain": "wikipedia",
+  "checks": [
+   {
+    "d": "wikipedia",
+    "contains": [
+     "مصر"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "كم عدد سكان مصر في 2020",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     104000000.0,
+     115000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "الناتج المحلي الاجمالي لليابان 2020",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     4800000000000.0,
+     5300000000000.0
+    ]
+   }
+  ]
+ },
+ {
+  "q": "متوسط العمر المتوقع في السعودية 2019",
+  "domain": "worldbank",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     74,
+     78
+    ]
+   }
+  ]
+ },
+ {
+  "q": "سعر الدولار مقابل اليورو يوم 2024-01-02",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     0.9,
+     0.925
+    ]
+   }
+  ]
+ },
+ {
+  "q": "كام سعر الجنيه الاسترليني بالدولار 2020-03-18",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "range": [
+     1.14,
+     1.19
+    ]
+   }
+  ]
+ },
+ {
+  "q": "سعر الجنيه المصري مقابل الدولار النهارده",
+  "domain": "currency",
+  "checks": [
+   {
+    "d": "currency",
+    "no_answer": true
+   }
+  ]
+ },
+ {
+  "q": "مين كسب كاس العالم 2018",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "فرنسا"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "مين هداف كاس العالم 2014",
+  "domain": "sports",
+  "checks": [
+   {
+    "d": "sports",
+    "contains": [
+     "Rodr"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "دراسات عن فيتامين د وكورونا",
+  "domain": "science",
+  "checks": [
+   {
+    "d": "science",
+    "contains": [
+     "vitamin D"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "كم عدد سكان اليابان 2020 ومين اخترع التليفون",
+  "domain": "multi",
+  "checks": [
+   {
+    "d": "worldbank",
+    "range": [
+     123000000.0,
+     128000000.0
+    ]
+   },
+   {
+    "d": "wikipedia",
+    "contains": [
+     "بيل"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "ايه احسن مطعم كشري في القاهرة",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "اكتبلي قصيدة عن النيل",
+  "domain": "none",
+  "checks": []
+ },
+ {
+  "q": "هل هتمطر بكره في القاهرة",
+  "domain": "none",
+  "checks": []
+ }
+]
